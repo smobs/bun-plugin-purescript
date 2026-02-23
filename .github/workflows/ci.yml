@@ -11,4 +11,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
-      - run: bun build index.ts --no-bundle --outdir=/dev/null
+      - run: bun build index.ts --target=bun --no-bundle > /dev/null
+      - run: bun test
