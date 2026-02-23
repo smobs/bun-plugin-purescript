@@ -1,0 +1,8 @@
+{
+  "name": "bun-plugin-purescript",
+  "version": "0.1.0",
+  "description": "Bun plugin that resolves .purs imports to compiled PureScript output",
+  "type": "module",
+  "main": "index.ts",
+  "license": "MIT"
+}
